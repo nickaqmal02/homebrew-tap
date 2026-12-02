@@ -1,8 +1,8 @@
 class Studynotch < Formula
   desc "Pomodoro timer and habit tracker that lives in your MacBook notch"
   homepage "https://github.com/nickaqmal02/ApexAgent"
-  url "https://github.com/nickaqmal02/ApexAgent/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "b22893be277b193bf7e5a554fd81904560c6f6b8ffbef329d25dcfee15c94719"
+  url "https://github.com/nickaqmal02/ApexAgent/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "dada47594c43c604b7a87f985d1c22d13e1d029314e65c70810b420fdc9dc8e6"
   license "MIT"
 
   depends_on macos: :ventura
