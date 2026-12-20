@@ -1,8 +1,8 @@
 class Kaizenotch < Formula
   desc "Pomodoro timer and habit tracker that lives in your MacBook notch"
   homepage "https://github.com/nickaqmal02/ApexAgent"
-  url "https://github.com/nickaqmal02/ApexAgent/archive/refs/tags/v0.4.3.tar.gz"
-  sha256 "d9414b0a549bad716b3e38531c03e366bcbaa28d9875c84de9833c75fcbb7bda"
+  url "https://github.com/nickaqmal02/ApexAgent/archive/refs/tags/v0.4.4.tar.gz"
+  sha256 "04dfcf1e8881555742b47771e7328c3e78e5e318f207db50d1cfc6fc6194a73a"
   license "MIT"
 
   depends_on macos: :ventura
